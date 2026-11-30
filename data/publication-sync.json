@@ -1,16 +1,9 @@
 {
-  "updated_at": "2026-11-23T18:26:27+00:00",
+  "updated_at": "2026-11-30T19:28:39+00:00",
   "scholar_records": 176,
-  "pubmed_records_examined": 106,
+  "pubmed_records_examined": 107,
   "site_records": 120,
   "review": [
-    {
-      "title": "Comparative gut microbiota and predicted functions associated with antibiotic resistance in Thai indigenous Pradu Hang Dam and commercial chickens",
-      "authors": "S Buddhasiri, P Tadee, N Kittiwan, B Pascoe, P Patchanee",
-      "publication": "Scientific Reports, 2026",
-      "year": "2026",
-      "reason": "Not matched to PubMed and not clearly a preprint"
-    },
     {
       "title": "Genomics of Antimicrobial Resistant Campylobacter Transmission Through UK Agri-Food Systems",
       "authors": "F Colles, B Pascoe, K Parfitt, K Jolley, J Bray, M Varga, S MacKay, ...",
@@ -139,8 +132,8 @@
     }
   ],
   "review_filter": {
-    "before": 63,
-    "after": 19,
+    "before": 62,
+    "after": 18,
     "rule": "Ben Pascoe author match; exclude obvious protocols/SOPs/theses/conference-only records"
   }
 }
