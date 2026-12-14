@@ -1,5 +1,36 @@
 [
   {
+    "id": "2026-helicobacter-global-research-priorities-pending",
+    "year": 2026,
+    "title": "Setting global research priorities for the efficient control and management of Helicobacter pylori infection in gastric cancer prevention: an international consensus exercise",
+    "authors": "Liang Wang and collaborators (including Ben Pascoe; full author list TBC)",
+    "journal": "eClinicalMedicine (under revision)",
+    "targetJournal": "eClinicalMedicine",
+    "type": "publication",
+    "publicationType": "pending",
+    "status": "pending",
+    "editorialStatus": "Revision in preparation; author forms requested 11 December 2026",
+    "doi": "",
+    "pmid": "",
+    "url": "",
+    "citation": "Setting global research priorities for the efficient control and management of Helicobacter pylori infection in gastric cancer prevention: an international consensus exercise. eClinicalMedicine (under revision; authorship details TBC).",
+    "selected": false,
+    "featuredHome": false,
+    "themeId": "prediction",
+    "theme": "Genomics, AI and disease prediction",
+    "summary": "International consensus exercise identifying research priorities for Helicobacter pylori control and gastric cancer prevention.",
+    "organisms": [
+      "Helicobacter"
+    ],
+    "topics": [
+      "Virulence and disease"
+    ],
+    "projects": [],
+    "geographies": [
+      "Global"
+    ]
+  },
+  {
     "id": "2026-bayesian-belief-network-gambia",
     "year": 2026,
     "citation": "Levontin P, Badji H, Bass P, Ceesay O, Conteh B, Hossain MJ, Goforth MP, Leach AW, Pascoe B, Ssebisubi M, Sheppard SK, Collins CM (2026) Using a Bayesian Belief Network to explore public health interventions in The Gambia. Journal of Public Health in Africa 17(1):a1765. doi: 10.4102/jphia.v17i1.1765",
@@ -118,8 +149,8 @@
     "status": "in press",
     "doi": "",
     "pmid": "",
-    "url": "",
-    "citation": "Cooper KK, Pascoe B, Parker CT (2026) Temporal pathological and proteomic characterization of watery diarrhea in a neonatal piglet model of Campylobacter jejuni infection. Pathogens (in press; accepted 12 December 2026).",
+    "url": "https://www.preprints.org/manuscript/202609.1293",
+    "citation": "Cooper KK, Pascoe B, Parker CT (2026) Temporal pathological and proteomic characterization of watery diarrhea in a neonatal piglet model of Campylobacter jejuni infection. Pathogens (in press; accepted 12 December 2026). Preprint doi: 10.20944/preprints202609.1293.v1.",
     "selected": false,
     "featuredHome": false,
     "themeId": "evolution",
@@ -549,37 +580,6 @@
     "publishedDate": "2026-01-01",
     "scholarCitationId": "UQrZ-fgAAAAJ:uAPFzskPt0AC",
     "scholarUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=UQrZ-fgAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=UQrZ-fgAAAAJ:uAPFzskPt0AC"
-  },
-  {
-    "title": "A stable, hierarchical LIN code system for Campylobacter jejuni and Campylobacter coli: A unified genomic nomenclature for lineage-level typing and global …",
-    "authors": "KM Parfitt, B Pascoe, KA Jolley, A Douglas, MP Goforth, SK Sheppard, ...",
-    "year": 2026,
-    "publishedDate": "2026-01-01",
-    "doi": "",
-    "pmid": "",
-    "journal": "bioRxiv, 2026.02. 10.705007, 2026",
-    "scholarCitationId": "UQrZ-fgAAAAJ:uUvzmPk0f8oC",
-    "scholarUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=UQrZ-fgAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=UQrZ-fgAAAAJ:uUvzmPk0f8oC",
-    "publicationType": "preprint",
-    "status": "preprint",
-    "type": "preprint",
-    "selected": false,
-    "featuredHome": false,
-    "themeId": "tools",
-    "theme": "Open genomic tools and surveillance",
-    "summary": "",
-    "id": "2026-a-stable-hierarchical-lin-code-system-for-campylobacter-jejuni-and-campylobacter",
-    "citation": "KM Parfitt, B Pascoe, KA Jolley, A Douglas, MP Goforth, SK Sheppard, ... (2026) A stable, hierarchical LIN code system for Campylobacter jejuni and Campylobacter coli: A unified genomic nomenclature for lineage-level typing and global …. bioRxiv, 2026.02. 10.705007, 2026",
-    "organisms": [
-      "Campylobacter"
-    ],
-    "topics": [
-      "Surveillance"
-    ],
-    "projects": [],
-    "geographies": [
-      "Global"
-    ]
   },
   {
     "id": "2025-comparative-genomic-analysis-of-mycoplasma-pneumoniae-isolated-in-the-united-kingdom-",
