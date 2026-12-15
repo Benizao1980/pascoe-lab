@@ -28,14 +28,15 @@
     "projects": [],
     "geographies": [
       "Global"
-    ]
+    ],
+    "publishedDate": "2027-01-01"
   },
   {
     "id": "2026-bayesian-belief-network-gambia",
     "year": 2026,
-    "citation": "Levontin P, Badji H, Bass P, Ceesay O, Conteh B, Hossain MJ, Goforth MP, Leach AW, Pascoe B, Ssebisubi M, Sheppard SK, Collins CM (2026) Using a Bayesian Belief Network to explore public health interventions in The Gambia. Journal of Public Health in Africa 17(1):a1765. doi: 10.4102/jphia.v17i1.1765",
-    "authors": "P Levontin, H Badji, P Bass, O Ceesay, B Conteh, MJ Hossain, M Goforth, ...",
-    "title": "Using a Bayesian Belief Network to explore public health interventions in The Gambia",
+    "citation": "Levontin P, Badji H, Bass P, Ceesay O, Conteh B, Hossain MJ, Goforth M, Leach AW, Pascoe B, Ssebisubi M, Sheppard SK, Collins CMT (2026) Using a Bayesian Belief Network to explore public health interventions in The Gambia.. Journal of public health in Africa 17(1):1765. doi: 10.4102/jphia.v17i1.1765",
+    "authors": "Levontin P, Badji H, Bass P, Ceesay O, Conteh B, Hossain MJ, Goforth M, Leach AW, Pascoe B, Ssebisubi M, Sheppard SK, Collins CMT",
+    "title": "Using a Bayesian Belief Network to explore public health interventions in The Gambia.",
     "doi": "10.4102/jphia.v17i1.1765",
     "type": "publication",
     "status": "published",
@@ -60,10 +61,11 @@
       "The Gambia",
       "Africa"
     ],
-    "pmid": "",
-    "journal": "Journal of Public Health in Africa 17 (1), 14, 2026",
+    "pmid": "43156943",
+    "journal": "Journal of public health in Africa",
     "scholarCitationId": "UQrZ-fgAAAAJ:oursBaop5wYC",
-    "scholarUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=UQrZ-fgAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=UQrZ-fgAAAAJ:oursBaop5wYC"
+    "scholarUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=UQrZ-fgAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=UQrZ-fgAAAAJ:oursBaop5wYC",
+    "abstract": "Diarrhoeal disease remains a leading cause of under-five mortality in The Gambia, yet prevention is complicated by multiple social, economic and environmental drivers. To develop and apply a participatory Bayesian Belief Network (BBN) to integrate scientific evidence with local knowledge and explore policy options for childhood diarrhoea prevention. The study was conducted as part of the GETCampy project and involved researchers and practitioners from Gambian and United Kingdom institutions. Literature review and socio-economic survey data collected in the Basse area of the Upper River Region of The Gambia informed subsequent expert elicitation used to build a BBN model. The modelling process enhanced collective understanding of the scientific, cultural, social and economic uncertainties; highlighted justice implications; revealed dependencies among factors influencing intervention efficacy; and generated insights into alternative courses of action. The BBN suggested that household-level changes alone have a limited impact on disease burden, whereas structural interventions targeting poverty, safe water access and sanitation infrastructure are more likely to deliver substantial and sustained improvements. Participatory BBNs provide a flexible framework for combining diverse evidence with local knowledge to support public health decision-making in resource-limited settings. This study demonstrates the value of collaboratively developed BBNs for informing public health decision-making, strengthening research partnerships and providing a framework to explore public health issues across local (cultural) and global (finance, climate) contexts."
   },
   {
     "id": "2026-lin-code-campylobacter-preprint",
@@ -134,44 +136,6 @@
     "geographies": [],
     "scholarCitationId": "UQrZ-fgAAAAJ:MDX3w3dAD3YC",
     "scholarUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=UQrZ-fgAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=UQrZ-fgAAAAJ:MDX3w3dAD3YC"
-  },
-  {
-    "id": "2026-campylobacter-piglet-watery-diarrhea-preprint",
-    "year": 2026,
-    "submittedDate": "2026-09-11",
-    "title": "Temporal Pathological and Proteomic Characterization of Watery Diarrhea in a Neonatal Piglet Model of Campylobacter jejuni Infection",
-    "authors": "Cooper KK, Pascoe B, Parker CT",
-    "journal": "Pathogens",
-    "targetJournal": "Pathogens",
-    "manuscriptId": "pathogens-4589148",
-    "type": "publication",
-    "publicationType": "journal",
-    "status": "published",
-    "doi": "10.3390/pathogens15121316",
-    "pmid": "",
-    "url": "https://www.mdpi.com/2076-0817/15/12/1316",
-    "citation": "Cooper KK, Pascoe B, Parker CT (2026) Temporal pathological and proteomic characterization of watery diarrhea in a neonatal piglet model of Campylobacter jejuni infection. Pathogens 15(12):1316. doi: 10.3390/pathogens15121316",
-    "selected": false,
-    "featuredHome": false,
-    "themeId": "evolution",
-    "theme": "Evolution and host adaptation",
-    "summary": "A neonatal piglet model maps the temporal pathology of Campylobacter jejuni-associated watery diarrhea and identifies bacterial proteins, including CJIE4 prophage-associated proteins, linked to the secretory disease phenotype.",
-    "abstract": "Strains of Campylobacter jejuni are known to produce two distinct diarrheal manifestations in humans: watery, cholera-like diarrhea and bloody, inflammatory diarrhea. Although the inflammatory form has been extensively studied, the mechanisms underlying watery manifestations remain poorly defined, largely due to the limitations of existing animal models. Using a neonatal piglet model, which closely mimics human gastrointestinal physiology, this study characterizes the temporal development of lesions associated with watery diarrhea induced by C. jejuni strain S3 and identifies proteins potentially involved in its pathogenesis. Clinical signs of self-limiting watery diarrhea appeared within 24 h post-infection, peaking at 48 h and largely resolving by 72 h. Gross pathology revealed significant fluid accumulation in the jejunum and colon, whereas histological assessment showed mild villus atrophy and minimal inflammation. Transmission electron microscopy demonstrated marked destruction of colonic microvilli at 24-48 h, followed by evidence of regeneration by 72 h, consistent with transient disruption of fluid absorption. Proteomic analysis of intestinal fluid at 72 h post-infection identified 180 C. jejuni proteins, including three prophage (CJIE4)-encoded proteins predominantly associated with watery diarrheal strains. Together, these findings are consistent with a model in which C. jejuni watery diarrhea results from the combined effects of increased jejunal fluid secretion and transient loss of colonic absorptive capacity. This study provides new insights into the secretory pathogenesis of C. jejuni and highlights phage-derived elements as potential mediators of disease phenotypes.",
-    "organisms": [
-      "Campylobacter"
-    ],
-    "topics": [
-      "Virulence and disease",
-      "Proteomics"
-    ],
-    "projects": [],
-    "geographies": [],
-    "scholarCitationId": "UQrZ-fgAAAAJ:i_7YvbSbtFEC",
-    "scholarUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=UQrZ-fgAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=UQrZ-fgAAAAJ:i_7YvbSbtFEC",
-    "postedDate": "2026-09-16",
-    "acceptedDate": "2026-12-12",
-    "preprintDoi": "10.20944/preprints202609.1293.v1",
-    "preprintUrl": "https://www.preprints.org/manuscript/202609.1293"
   },
   {
     "id": "2026-shigella-serotyping-plos-ntd-in-press",
@@ -500,6 +464,45 @@
     "summary": ""
   },
   {
+    "id": "2026-campylobacter-piglet-watery-diarrhea-preprint",
+    "year": 2026,
+    "submittedDate": "2026-09-11",
+    "title": "Temporal Pathological and Proteomic Characterization of Watery Diarrhea in a Neonatal Piglet Model of Campylobacter jejuni Infection",
+    "authors": "KK Cooper, B Pascoe, CT Parker",
+    "journal": "Pathogens",
+    "targetJournal": "Pathogens",
+    "manuscriptId": "pathogens-4589148",
+    "type": "publication",
+    "publicationType": "journal",
+    "status": "published",
+    "doi": "10.3390/pathogens15121316",
+    "pmid": "",
+    "url": "https://www.mdpi.com/2076-0817/15/12/1316",
+    "citation": "Cooper KK, Pascoe B, Parker CT (2026) Temporal pathological and proteomic characterization of watery diarrhea in a neonatal piglet model of Campylobacter jejuni infection. Pathogens 15(12):1316. doi: 10.3390/pathogens15121316",
+    "selected": false,
+    "featuredHome": false,
+    "themeId": "evolution",
+    "theme": "Evolution and host adaptation",
+    "summary": "A neonatal piglet model maps the temporal pathology of Campylobacter jejuni-associated watery diarrhea and identifies bacterial proteins, including CJIE4 prophage-associated proteins, linked to the secretory disease phenotype.",
+    "abstract": "Strains of Campylobacter jejuni are known to produce two distinct diarrheal manifestations in humans: watery, cholera-like diarrhea and bloody, inflammatory diarrhea. Although the inflammatory form has been extensively studied, the mechanisms underlying watery manifestations remain poorly defined, largely due to the limitations of existing animal models. Using a neonatal piglet model, which closely mimics human gastrointestinal physiology, this study characterizes the temporal development of lesions associated with watery diarrhea induced by C. jejuni strain S3 and identifies proteins potentially involved in its pathogenesis. Clinical signs of self-limiting watery diarrhea appeared within 24 h post-infection, peaking at 48 h and largely resolving by 72 h. Gross pathology revealed significant fluid accumulation in the jejunum and colon, whereas histological assessment showed mild villus atrophy and minimal inflammation. Transmission electron microscopy demonstrated marked destruction of colonic microvilli at 24-48 h, followed by evidence of regeneration by 72 h, consistent with transient disruption of fluid absorption. Proteomic analysis of intestinal fluid at 72 h post-infection identified 180 C. jejuni proteins, including three prophage (CJIE4)-encoded proteins predominantly associated with watery diarrheal strains. Together, these findings are consistent with a model in which C. jejuni watery diarrhea results from the combined effects of increased jejunal fluid secretion and transient loss of colonic absorptive capacity. This study provides new insights into the secretory pathogenesis of C. jejuni and highlights phage-derived elements as potential mediators of disease phenotypes.",
+    "organisms": [
+      "Campylobacter"
+    ],
+    "topics": [
+      "Virulence and disease",
+      "Proteomics"
+    ],
+    "projects": [],
+    "geographies": [],
+    "scholarCitationId": "UQrZ-fgAAAAJ:i_7YvbSbtFEC",
+    "scholarUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=UQrZ-fgAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=UQrZ-fgAAAAJ:i_7YvbSbtFEC",
+    "postedDate": "2026-09-16",
+    "acceptedDate": "2026-12-12",
+    "preprintDoi": "10.20944/preprints202609.1293.v1",
+    "preprintUrl": "https://www.preprints.org/manuscript/202609.1293",
+    "publishedDate": "2026-01-01"
+  },
+  {
     "id": "2026-peru-coli-emergence-preprint",
     "year": 2026,
     "citation": "Pascoe B, Mourkas E, Schiaffino F, et al. (2026) Recent emergence of a multidrug-resistant Campylobacter coli lineage linked to poultry intensification in the Peruvian Amazon. Research Square preprint. doi: 10.21203/rs.3.rs-8865396/v1. Nature Communications: accepted in principle, final revisions pending.",
@@ -579,6 +582,37 @@
     "publishedDate": "2026-01-01",
     "scholarCitationId": "UQrZ-fgAAAAJ:uAPFzskPt0AC",
     "scholarUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=UQrZ-fgAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=UQrZ-fgAAAAJ:uAPFzskPt0AC"
+  },
+  {
+    "title": "A stable, hierarchical LIN code system for Campylobacter jejuni and Campylobacter coli: A unified genomic nomenclature for lineage-level typing and global …",
+    "authors": "KM Parfitt, B Pascoe, KA Jolley, A Douglas, MP Goforth, SK Sheppard, ...",
+    "year": 2026,
+    "publishedDate": "2026-01-01",
+    "doi": "",
+    "pmid": "",
+    "journal": "bioRxiv, 2026.02. 10.705007, 2026",
+    "scholarCitationId": "UQrZ-fgAAAAJ:uUvzmPk0f8oC",
+    "scholarUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=UQrZ-fgAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=UQrZ-fgAAAAJ:uUvzmPk0f8oC",
+    "publicationType": "preprint",
+    "status": "preprint",
+    "type": "preprint",
+    "selected": false,
+    "featuredHome": false,
+    "themeId": "tools",
+    "theme": "Open genomic tools and surveillance",
+    "summary": "",
+    "id": "2026-a-stable-hierarchical-lin-code-system-for-campylobacter-jejuni-and-campylobacter",
+    "citation": "KM Parfitt, B Pascoe, KA Jolley, A Douglas, MP Goforth, SK Sheppard, ... (2026) A stable, hierarchical LIN code system for Campylobacter jejuni and Campylobacter coli: A unified genomic nomenclature for lineage-level typing and global …. bioRxiv, 2026.02. 10.705007, 2026",
+    "organisms": [
+      "Campylobacter"
+    ],
+    "topics": [
+      "Surveillance"
+    ],
+    "projects": [],
+    "geographies": [
+      "Global"
+    ]
   },
   {
     "id": "2025-comparative-genomic-analysis-of-mycoplasma-pneumoniae-isolated-in-the-united-kingdom-",
